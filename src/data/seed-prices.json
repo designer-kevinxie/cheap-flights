@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "queriedAt": "2026-12-27",
+    "departDate": "2027-02-17",
+    "returnDate": "2027-02-19",
+    "passengers": 2,
+    "cabin": "economy",
+    "currency": "JPY",
+    "tripType": "round_trip",
+    "priceBasis": "2人往返每人价（含税基准参考，廉航不含托运行李）",
+    "disclaimer": "价格为 2026-12-27 查询时点参考价，实时票价与行李规则以航司官网为准。"
+  },
+  "entries": [
+    {
+      "destinationCode": "OKA",
+      "originCode": "KIX",
+      "pricePerPersonJpy": 23830,
+      "flightTimeNote": "午去晚回或早去午回可选，单程约 2h15m",
+      "splitTicket": false,
+      "baggageExcluded": true,
+      "redEyeArrival": false
+    },
+    {
+      "destinationCode": "CTS",
+      "originCode": "KIX",
+      "pricePerPersonJpy": 24050,
+      "flightTimeNote": "上午出发 / 傍晚返程班次较多，单程约 2h",
+      "splitTicket": false,
+      "baggageExcluded": true,
+      "redEyeArrival": false
+    },
+    {
+      "destinationCode": "PUS",
+      "originCode": "KIX",
+      "pricePerPersonJpy": 38651,
+      "flightTimeNote": "早去晚回可玩满 2.5 天，单程仅约 1h35m",
+      "splitTicket": true,
+      "baggageExcluded": true,
+      "redEyeArrival": false
+    },
+    {
+      "destinationCode": "ICN",
+      "originCode": "KIX",
+      "pricePerPersonJpy": 39840,
+      "flightTimeNote": "低价档常见晚去早回，留意避开深夜落地",
+      "splitTicket": true,
+      "baggageExcluded": true,
+      "redEyeArrival": true
+    },
+    {
+      "destinationCode": "HKG",
+      "originCode": "KIX",
+      "pricePerPersonJpy": 45582,
+      "flightTimeNote": "去程约 4h05m，低价多含晚班去或清晨回",
+      "splitTicket": true,
+      "baggageExcluded": true,
+      "redEyeArrival": true
+    },
+    {
+      "destinationCode": "TPE",
+      "originCode": "KIX",
+      "pricePerPersonJpy": 46229,
+      "flightTimeNote": "单程约 3h，廉航低价档常需早起或红眼返程",
+      "splitTicket": true,
+      "baggageExcluded": true,
+      "redEyeArrival": false
+    }
+  ]
+}
